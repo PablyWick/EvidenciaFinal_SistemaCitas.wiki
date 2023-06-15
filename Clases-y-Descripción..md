@@ -44,4 +44,5 @@ admins (tipo Map<String, String>): Almacena los administradores del sistema junt
 Métodos:
 main(String[] args): Es el punto de entrada del programa. Permite iniciar sesión como administrador y realiza diversas acciones, como dar de alta un doctor, dar de alta un paciente, crear una cita y salir del sistema.
 authenticateAdmin(String username, String password): Verifica si el nombre de usuario y la contraseña ingresados corresponden a un administrador válido.
+
 Estas clases forman parte de un sistema básico de citas médicas donde se pueden agregar doctores, pacientes y crear citas entre ellos.
